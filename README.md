@@ -36,3 +36,7 @@ Each line is a JSON object for one section in reading order:
 ## License
 
 The text of *Moby-Dick* (`PG #2701`) is in the public domain. The score dataset and chart are released for open verification and reuse.
+
+## AI Disclosure
+
+I made this with Google Gemini 4 Neon.
